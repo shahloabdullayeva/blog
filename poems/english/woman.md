@@ -33,6 +33,8 @@ woman must be a slut to leave her home
 and a man went out to see the world
 woman just waiting by the phone
 and a man is busy
+woman is just angry
+and a man is right
 
 woman is just sensitive
 and a man is honest
@@ -52,8 +54,6 @@ woman just said no
 and a man didn't hear it
 woman just said okay
 and a man loves hearing that
-woman is just angry
-and a man is right
 
 &nbsp;
 
