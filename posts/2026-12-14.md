@@ -6,6 +6,7 @@ woman
 just a man's crooked bone
 just a yes he likes to hear
 just a voice he lowers with a look
+just the hands that clean and cook
 just a name he gives to his children
 just a daughter - lamb to slaughter
 just a silence in the car
