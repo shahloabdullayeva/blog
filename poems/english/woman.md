@@ -39,8 +39,6 @@ woman is just tired
 and a man is exhausted
 woman must be a slut to leave her home
 and a man went out to see the world
-woman is just angry
-and a man is right
 
 woman is just jealous
 and a man has friends
@@ -52,6 +50,8 @@ woman just forgot her place
 and a man remembered his
 woman just said no
 and a man didn't hear it
+woman is just angry
+and a man is right
 woman just said okay
 and a man loves hearing that
 
