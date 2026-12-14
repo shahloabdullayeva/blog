@@ -51,7 +51,7 @@ and a man remembered his
 woman just said no
 and a man didn't hear it
 woman just said okay
-and a man said he loves to hear that
+and a man loves hearing that
 woman is just angry
 and a man is right
 
