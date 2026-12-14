@@ -2,22 +2,6 @@
 
 *Charlotte.*
 
-woman
-just a man's crooked bone
-just a yes he likes to hear
-just a phone that rings and rings
-just a message left on read
-just a call he'll return later
-just an opinion he says he "respects"
-just a voice he lowers with a look
-just a name he gives to his children
-just a daughter - lamb to slaughter
-just a cook for the guests
-just a smile at the table
-just a silence in the car
-just a promise to be patient
-just a shape that bends where he needs it
-
 woman is just emotional
 and a man has his reasons
 woman is just sensitive
