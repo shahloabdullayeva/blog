@@ -3181,6 +3181,53 @@
     "genre": "uzbek & world"
   },
   {
+    "id": "shabzadeh",
+    "artist": "Ebi",
+    "title": "Shabzadeh",
+    "album": "Shabzadeh",
+    "duration": 293,
+    "youtube": "eCuaycWw23U",
+    "date": "1990-01-01",
+    "genre": "uzbek & world"
+  },
+  {
+    "id": "jomeh",
+    "artist": "Farhad Mehrad",
+    "title": "Jomeh",
+    "duration": 274,
+    "youtube": "ZvUl6KhtzT8",
+    "date": "1971-01-01",
+    "genre": "uzbek & world"
+  },
+  {
+    "id": "pol",
+    "artist": "Googoosh",
+    "title": "Pol",
+    "album": "Pol",
+    "duration": 342,
+    "youtube": "ED6QVQNkHr4",
+    "date": "1975-01-01",
+    "genre": "uzbek & world"
+  },
+  {
+    "id": "man-amadeh-am",
+    "artist": "Googoosh",
+    "title": "Man Amadeh Am",
+    "duration": 270,
+    "youtube": "HxvUQ1PSqfs",
+    "date": "1975-06-01",
+    "genre": "uzbek & world"
+  },
+  {
+    "id": "soghati",
+    "artist": "Hayedeh",
+    "title": "Soghati",
+    "duration": 359,
+    "youtube": "vREqfHT9RVQ",
+    "date": "1977-01-01",
+    "genre": "uzbek & world"
+  },
+  {
     "id": "sogindim",
     "artist": "Konsta & Lola",
     "title": "Sog'indim",
@@ -3192,6 +3239,15 @@
     "lrclib": 12398627
   },
   {
+    "id": "gol-e-yakh",
+    "artist": "Kourosh Yaghmaei",
+    "title": "Gol-e Yakh",
+    "duration": 307,
+    "youtube": "EmhqVPXOKo4",
+    "date": "1973-01-01",
+    "genre": "uzbek & world"
+  },
+  {
     "id": "mayonaka-no-door-stay-with-me",
     "artist": "Miki Matsubara",
     "title": "Mayonaka no Door (Stay with Me)",
@@ -3201,6 +3257,43 @@
     "date": "1979-11-05",
     "genre": "uzbek & world",
     "lrclib": 36851869
+  },
+  {
+    "id": "morgh-e-sahar",
+    "artist": "Mohammad Reza Shajarian",
+    "title": "Morgh-e Sahar",
+    "duration": 471,
+    "youtube": "Ye6d4zXdtUc",
+    "date": "1980-01-01",
+    "genre": "uzbek & world"
+  },
+  {
+    "id": "toranj",
+    "artist": "Mohsen Namjoo",
+    "title": "Toranj",
+    "album": "Toranj",
+    "duration": 531,
+    "youtube": "7xRhLx-XPL8",
+    "date": "2007-01-01",
+    "genre": "uzbek & world"
+  },
+  {
+    "id": "ey-sareban",
+    "artist": "Mohsen Namjoo",
+    "title": "Ey Sareban",
+    "duration": 318,
+    "youtube": "Z9q_CKXVIVw",
+    "date": "2009-01-01",
+    "genre": "uzbek & world"
+  },
+  {
+    "id": "zolf",
+    "artist": "Mohsen Namjoo",
+    "title": "Zolf",
+    "duration": 362,
+    "youtube": "C5JuqJ82Oa8",
+    "date": "2011-01-01",
+    "genre": "uzbek & world"
   },
   {
     "id": "man-mast",
@@ -3219,6 +3312,16 @@
     "duration": 358,
     "youtube": "BsE6cbCSBTE",
     "date": "2020-07-17",
+    "genre": "uzbek & world"
+  },
+  {
+    "id": "baraye",
+    "artist": "Shervin Hajipour",
+    "title": "Baraye",
+    "album": "Single",
+    "duration": 132,
+    "youtube": "z8xXiqyfBg0",
+    "date": "2022-09-27",
     "genre": "uzbek & world"
   },
   {
